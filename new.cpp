@@ -479,6 +479,7 @@ obj2.display();
 form obj3;
 obj3.intialise("kanni",19,5555);
 obj3.display();
+//ksjflsjfslf
 
 // obj1.name="sumit mahant ";
 // obj1.age=20;
