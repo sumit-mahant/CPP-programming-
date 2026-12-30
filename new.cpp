@@ -448,37 +448,37 @@ using namespace std;
 //         b.show();
 
 //     }
-class form{
-    public:
+// class form{
+//     public:
 
-string name;//data members || properties||attributes
-int age;
-int RollNumber;
-form(){//consturctor
-    cout<<"hello sumit\n";
-}
-void intialise(string n, int a,double b){//member function||behaviour
-    name=n;
-    age=a;
-    RollNumber=b;
-}
-void display(){
-    cout<<name<<"/ "<<age<<" /"<<RollNumber<<endl;
-}
-};
+// string name;//data members || properties||attributes
+// int age;
+// int RollNumber;
+// form(){//consturctor
+//     cout<<"hello sumit\n";
+// }
+// void intialise(string n, int a,double b){//member function||behaviour
+//     name=n;
+//     age=a;
+//     RollNumber=b;
+// }
+// void display(){
+//     cout<<name<<"/ "<<age<<" /"<<RollNumber<<endl;
+// }
+// };
 
 
-int main (){
-form obj1;
-obj1.intialise("sumit",21,251770009);
-obj1.display();
-form obj2;
-obj2.intialise("aman",16,2322323);
+// int main (){
+// form obj1;
+// obj1.intialise("sumit",21,251770009);
 // obj1.display();
-obj2.display();
-form obj3;
-obj3.intialise("kanni",19,5555);
-obj3.display();
+// form obj2;
+// obj2.intialise("aman",16,2322323);
+// // obj1.display();
+// obj2.display();
+// form obj3;
+// obj3.intialise("kanni",19,5555);
+// obj3.display();
 //ksjflsjfslf
 
 // obj1.name="sumit mahant ";
@@ -489,6 +489,6 @@ obj3.display();
 
 // cout<<obj1.name<<""<<obj1.age<<endl<<obj1.RollNumber;
 // cout<<obj2.name<<""<<obj2.age<<endl;
-}
+// }
 
 

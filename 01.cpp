@@ -1,8 +1,119 @@
 #include <iostream>
+#include <string>
 using namespace std;
+// class teacher{
+       
+   
+    // string name;
+    // string dept;
+    // double salary ;
+    //nonparameterized cunctructor 
+    // teacher(){
+    //     cout<<"this is the beganing\n ";
+    // }
+    // public:
+    // teacher (string n,string d,double sal){//parameterized  conctroctur 
+       
+    //     name=n;
+    //     dept=d;
+    //     salary=sal;
 
-const int M=1e9+7;
-int main(){
+
+    // }
+    // string name;
+    // srting dept;
+    // double salary;
+ 
+    // void deptChange(string newdebt){
+    //     dept =newdebt;
+    // }
+    // //setter 
+    // void setsalary(double s){
+    //     salary =s;
+    // }
+    // //getter 
+    // double getsalary(){
+    //     return salary ;
+    // }
+//     void getinfo(){
+//         cout<<"name-:\n",name;
+//         cout<<"department-:\n",dept;
+//         cout<<"salry =\n",salary;
+//     }
+// };
+// int main(){
+//      teacher t1("sumit","coputerscience",400000);
+    //  t1.name="sumit mahant ";
+    //  t1.dept="computer science ";
+    //  t1.setsalary(400000);
+    //  t1.salary=500000;
+    //  teacher t2;
+// cout<<t1.name<<endl;
+// cout<<t1.dept<<endl;
+// cout<<t1.getsalary()<<endl;
+// t1.getinfo();
+// cout<<t1.salary<<endl;
+// }
+// Example of a constructor 😊😊
+// class student{
+// public:
+// string name;
+// int age ;
+// student(){
+//     name="sumit";
+//      age=21;
+// }
+// void display(){
+//     cout<<"name="<<name<<endl;
+//     cout<<"age="<<age<<endl;
+// }
+
+// };
+// int main(){
+//     student s1;
+//     s1.display();
+// }
+// class student {
+//     public:
+//     string name;
+//     int age;
+
+//     student(string n,int a){
+//         name=n;
+//         age=a;
+//     }
+//     void display(){
+//         cout<<name<<endl;
+//         cout<<age<<endl;
+//     }
+// };
+// int main(){
+//     student s1("sumit",21);
+//     s1.display();
     
+// }
+//USE OF THIS KEYWORDS⭐⭐
+class student {
+    public:
+    string name;
+    int age;
 
+    student(string name,int age){
+       this->name=name;
+        this->age=age;
+    }
+    void display(){
+        cout<<name<<endl;
+        cout<<age<<endl;
+    }
+
+    //copy conctructor 
+};
+int main(){
+    student s1("sumit",21);
+    student s2(s1);// default copy conctructor invoke 😁😁
+    s2.display();
+    s1.display();
+    
 }
+
