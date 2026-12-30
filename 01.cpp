@@ -93,27 +93,32 @@ using namespace std;
     
 // }
 //USE OF THIS KEYWORDS⭐⭐
-class student {
-    public:
-    string name;
-    int age;
+// class student {
+//     public:
+//     string name;
+//     int age;
 
-    student(string name,int age){
-       this->name=name;
-        this->age=age;
-    }
-    void display(){
-        cout<<name<<endl;
-        cout<<age<<endl;
-    }
+//     student(string name,int age){
+//        this->name=name;
+//         this->age=age;
+//     }
+//     void display(){
+//         cout<<name<<endl;
+//         cout<<age<<endl;
+//     }
 
-    //copy conctructor 
-};
-int main(){
-    student s1("sumit",21);
-    student s2(s1);// default copy conctructor invoke 😁😁
-    s2.display();
-    s1.display();
+//     //copy conctructor 
+//     student(student &orgObj){
+//         cout<<"I am the boss";
+//         name=orgObj.name;
+//         age=orgObj.age;
+//     }
+// };
+// int main(){
+//     student s1("sumit",21);
+//     student s2(s1);// default copy conctructor invoke 😁😁
+//     s2.display();
+//     s1.display();
     
-}
+// }
 
