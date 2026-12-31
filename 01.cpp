@@ -220,6 +220,10 @@ using namespace std;
 //polymorphism 😁😁😁
 //FUNCTION OVERLOADING 
 class print{
+public:
+void show(int x){
+    cout<<"interger="<<x<<endl;
+}
 
 
 };
