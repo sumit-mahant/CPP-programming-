@@ -121,40 +121,57 @@ using namespace std;
 //     s1.display();
     
 // }
-class person{
-public:
-  string name;
-  int age;
+// class person{
+// public:
+//   string name;
+//   int age;
 
 //   person(string name,iint age){
 //     this->name=name;
 //     this->age=age;
 //   }
-person(){
-  cout<<"parent conctructor"<<endl;
-}
-};
-class student: public person{
-    public:
-     student(){
-        cout<<"child class conc......"<<endl;
-     }
-     int rollNo;
+// person(){
+//   cout<<"parent conctructor"<<endl;
+// }
+// };
+// class student: public person{
+//     public:
+//      student(){
+//         cout<<"child class conc......"<<endl;
+//      }
+//      int rollNo;
 
-     void getinfo(){
-        cout<<"name="<<name<<endl;
-        cout<<"age="<<age<<endl;
-        cout<<"rollNumber="<<rollNo<<endl;
+    //  void getinfo(){
+    //     cout<<"name="<<name<<endl;
+    //     cout<<"age="<<age<<endl;
+    //     cout<<"rollNumber="<<rollNo<<endl;
 
-     }
-
-};
+    //  }
 
 
-int main(){
-    student s1;
-    s1.name="lund ";
-    s1.age=21;
-    s1.rollNo=105;
-    s1.getinfo();
-}
+// };
+// class graduate :public student {
+//     public:
+//     string reserchArea;
+
+//     void getinfo(){
+//          cout<<"name="<<name<<endl;
+//         cout<<"age="<<age<<endl;
+//         cout<<"rollNumber="<<rollNo<<endl;
+//         cout<<"reserchArea"<<reserchArea<<endl;
+
+
+//     }
+
+// };
+
+
+// int main(){
+//     graduate s1;
+//     s1.name="lund ";
+//     s1.age=21;
+//     s1.rollNo=105;
+//     s1.reserchArea="cse";
+
+//     s1.getinfo();
+// }
