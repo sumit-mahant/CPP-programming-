@@ -219,18 +219,18 @@ using namespace std;
 // }
 //polymorphism 😁😁😁
 //FUNCTION OVERLOADING 
-class print{
-public:
-void show(int x){
-    cout<<"interger="<<x<<endl;
-}
-void show(char ch){
-    cout<<"character="<<ch<<endl;
-}
+// class print{
+// public:
+// void show(int x){
+//     cout<<"interger="<<x<<endl;
+// }
+// void show(char ch){
+//     cout<<"character="<<ch<<endl;
+// }
 
-};
-int main(){
- print p1;
- p1.show('%');
- p1.show(12);
-}
+// };
+// int main(){
+//  print p1;
+//  p1.show('%');
+//  p1.show(12);
+// }
