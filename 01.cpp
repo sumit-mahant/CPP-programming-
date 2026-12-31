@@ -175,26 +175,26 @@ using namespace std;
 
 //     s1.getinfo();
 // }
-class student {
-   public:
-   string name;
-   int rollNo;
+// class student {
+//    public:
+//    string name;
+//    int rollNo;
 
-};
-class teacher {
- public:
- string subject ;
- double salary;
-};
-class TA : public student , public teacher{
+// };
+// class teacher {
+//  public:
+//  string subject ;
+//  double salary;
+// };
+// class TA : public student , public teacher{
     
-};
+// };
 
-int main(){
-TA t1;
-t1.name="sumit mahant";
-t1.subject="computer science";
+// int main(){
+// TA t1;
+// t1.name="sumit mahant";
+// t1.subject="computer science";
 
-cout<<t1.name<<endl;
-cout<<t1.subject<<endl;
-}
+// cout<<t1.name<<endl;
+// cout<<t1.subject<<endl;
+// }
