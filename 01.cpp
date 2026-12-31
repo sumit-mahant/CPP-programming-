@@ -198,18 +198,23 @@ using namespace std;
 // cout<<t1.name<<endl;
 // cout<<t1.subject<<endl;
 // }
-class student{
-string name;
+// class student{
+//     public:
+// string name;
 
-student (){
-    cout<<"nonparameterisesd conctructor";
-}
-student(string name){
-    this->name=name;
-}
+// student (){
+//     cout<<"nonparameterisesd conctructor";
+// }
+// student(string name){
+//     cout<<"parameterized ";
+//     this->name=name;
+// }
 
-};
-int main(){
-   
+// };
+// int main(){
+//     student s2;
+//    student s1("tony stark");
+// //    cout<<s1.name<<endl;
 
-}
+// }
+//polymorphism 😁😁😁
