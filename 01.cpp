@@ -175,4 +175,9 @@ using namespace std;
 
 //     s1.getinfo();
 // }
+class student {
+   public:
+   string name;
+   int rollNo;
 
+};
