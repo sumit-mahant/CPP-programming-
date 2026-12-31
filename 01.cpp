@@ -204,5 +204,12 @@ string name;
 student (){
     cout<<"nonparameterisesd conctructor";
 }
+student(string name){
+    this->name=name;
+}
 
 };
+int main(){
+   
+
+}
