@@ -234,3 +234,19 @@ using namespace std;
 //  p1.show('%');
 //  p1.show(12);
 // }
+class parent{
+    public:
+
+  void getinfo(){
+    cout<<"parent class\n";
+  }
+
+
+};
+class child:public parent{
+
+  void getinfo(){
+    cout<<"child class\n";
+  }
+
+}
