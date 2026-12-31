@@ -230,6 +230,7 @@ void show(char ch){
 
 };
 int main(){
-
-    
+ print p1;
+ p1.show('%');
+ p1.show(12);
 }
