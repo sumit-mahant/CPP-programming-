@@ -224,6 +224,12 @@ public:
 void show(int x){
     cout<<"interger="<<x<<endl;
 }
-
+void show(char ch){
+    cout<<"character="<<ch<<endl;
+}
 
 };
+int main(){
+
+    
+}
