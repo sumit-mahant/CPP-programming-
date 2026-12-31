@@ -198,3 +198,11 @@ using namespace std;
 // cout<<t1.name<<endl;
 // cout<<t1.subject<<endl;
 // }
+class student{
+string name;
+
+student (){
+    cout<<"nonparameterisesd conctructor";
+}
+
+};
