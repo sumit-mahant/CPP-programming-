@@ -234,19 +234,32 @@ using namespace std;
 //  p1.show('%');
 //  p1.show(12);
 // }
-class parent{
-    public:
+// class parent{
+//     public:
 
-  void getinfo(){
-    cout<<"parent class\n";
-  }
+//   void getinfo(){
+//     cout<<"parent class\n";
+//   }
+//   virtual void hello(){
+//     cout<<"hello from parent\n";
+//   }
 
+// };
+// class child:public parent{
+//   public:
+//   void getinfo(){
+//     cout<<"child class\n";
+//   }
+//  void hello(){
+//     cout<<"hello from child\n";
+//   }
+// };
+// int main(){
+//     parent p1;
+//     p1.hello();
 
-};
-class child:public parent{
-
-  void getinfo(){
-    cout<<"child class\n";
-  }
-
-}
+//     p1.getinfo();
+//   child c1;
+//   c1.hello();
+//   c1.getinfo();
+// }
