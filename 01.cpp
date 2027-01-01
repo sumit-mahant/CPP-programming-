@@ -280,8 +280,8 @@ class student{
 };
 
 int main(){
-  studnet s1;
-  
+  student s1;
+  s1.display();
 }
 // #include <iostream>
 // using namespace std;
