@@ -264,10 +264,11 @@ using namespace std;
 //   c1.getinfo();
 // }
 //inline function :::::
-inline int square(int x){
-  return x*x;
-}
-int main(){
- int num=5;
- cout<<"square="<<square(num);
-}
+// inline int square(int x){
+//   return x*x;
+// }
+// int main(){
+//  int num=5;
+//  cout<<"square="<<square(num);
+// }
+
