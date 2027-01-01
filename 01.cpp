@@ -271,4 +271,44 @@ using namespace std;
 //  int num=5;
 //  cout<<"square="<<square(num);
 // }
+class student{
+  public:
+  int marks=25;
+  void display(){
+    cout<<"marks of the studnet="<<marks;
+  }
+};
 
+int main(){
+  studnet s1;
+  
+}
+// #include <iostream>
+// using namespace std;
+
+// class Student
+// {
+// private:
+//     int marks = 95;
+
+//     friend class Teacher;
+// };
+
+// class Teacher
+// {
+// public:
+//     void display(Student s)
+//     {
+//         cout << "Marks = " << s.marks;
+//     }
+// };
+
+// int main()
+// {
+//     Student s;
+//     Teacher t;
+
+//     t.display(s);
+
+//     return 0;
+// }
